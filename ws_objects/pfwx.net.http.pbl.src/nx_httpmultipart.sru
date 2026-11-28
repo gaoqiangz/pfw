@@ -12,6 +12,9 @@ public function nx_httpmultipart AddField(readonly string name,readonly blob val
 public function nx_httpmultipart AddFile(readonly string name,readonly string filepath)
 public function nx_httpmultipart AddFile(readonly string name,readonly string filepath,readonly string filename)
 public function nx_httpmultipart AddFile(readonly string name,readonly string filepath,readonly string filename,readonly string mime)
+public function nx_httpmultipart AddFile(readonly string name,readonly blob data)
+public function nx_httpmultipart AddFile(readonly string name,readonly blob data,readonly string filename)
+public function nx_httpmultipart AddFile(readonly string name,readonly blob data,readonly string filename,readonly string mime)
 public function string GetBoundary()
 end type
 global nx_httpmultipart nx_httpmultipart
